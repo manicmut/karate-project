@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(mvn -version)",
+      "PowerShell(java -version)",
+      "PowerShell(echo $env:JAVA_HOME)",
+      "PowerShell(New-Item -ItemType Directory -Force -Path \"c:\\\\karate-project\\\\src\\\\test\\\\java\\\\com\\\\mycompany\\\\api\\\\articles\")",
+      "PowerShell(New-Item -ItemType Directory -Force -Path \"c:\\\\karate-project\\\\src\\\\test\\\\java\\\\com\\\\mycompany\\\\api\\\\tags\")"
+    ]
+  }
+}
