@@ -8,8 +8,9 @@ pipeline {
     }
 
     environment {
+        JAVA_HOME = 'C:\\Program Files\\Java\\jdk-21'
         MAVEN_HOME = 'C:\\apache-maven-3.9.16'
-        PATH = "${MAVEN_HOME}\\bin;${env.PATH}"
+        PATH = "${JAVA_HOME}\\bin;${MAVEN_HOME}\\bin;${env.PATH}"
     }
 
     stages {

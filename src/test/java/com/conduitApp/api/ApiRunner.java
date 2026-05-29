@@ -1,17 +1,17 @@
-package com.mycompany.ui;
+package com.conduitApp.api;
 
 import com.intuit.karate.Results;
 import com.intuit.karate.Runner;
 import org.junit.jupiter.api.Test;
 import static org.junit.jupiter.api.Assertions.*;
 
-class UiRunner {
+public class ApiRunner {
 
     @Test
-    void testUiOnly() {
-        Results results = Runner.path("classpath:com/mycompany/ui")
-                .outputCucumberJson(true)
-                .parallel(2);
+    void testParallel() {
+        Results results = Runner.path("classpath:com/conduitApp/api")
+                .outputHtmlReport(true)
+                .parallel(5);
         assertEquals(0, results.getFailCount(), results.getErrorMessages());
     }
 }
